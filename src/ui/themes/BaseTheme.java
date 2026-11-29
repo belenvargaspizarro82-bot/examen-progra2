@@ -3,75 +3,22 @@ package ui.themes;
 import java.awt.Color;
 import java.awt.Font;
 
-public class BaseTheme implements Theme {
+/** Colores y fuentes de toda la aplicación. */
+public class BaseTheme {
+    public static final Color BACKGROUND = new Color(245, 247, 250);
+    public static final Color PANEL = new Color(255, 255, 255);
+    public static final Color PRIMARY = new Color(52, 100, 200);
+    public static final Color PRIMARY_HOVER = new Color(40, 80, 170);
+    public static final Color DANGER = new Color(200, 60, 60);
+    public static final Color DANGER_HOVER = new Color(170, 45, 45);
+    public static final Color TEXT = new Color(30, 35, 45);
+    public static final Color TEXT_LIGHT = Color.WHITE;
+    public static final Color TEXT_HINT = new Color(140, 148, 160);
+    public static final Color BORDER = new Color(200, 205, 215);
+    public static final Color TABLE_HEADER = new Color(52, 100, 200);
+    public static final Color TABLE_SELECTION = new Color(205, 220, 250);
 
-    @Override
-    public String getName() {
-        return "Base Theme";
-    }
-
-    @Override
-    public Color backgroud() {
-        return hex("#355872");
-    }
-
-    @Override
-    public Color surface() {
-        return hex("#F7F8F0");
-    }
-
-    @Override
-    public Color secondSurface() {
-        return hex("#9CD5FF");
-    }
-
-    @Override
-    public Color primary() {
-        return hex("#7AAACEd");
-    }
-
-    @Override
-    public Font font(int style, float size) {
-        return new Font("Arial", style, (int) size);
-    }
-
-    private Color hex(String color) {
-        return Color.decode(color);
-    }
-
-    @Override
-    public Color primaryBase() {
-        return Color.decode("#213448");
-    }
-
-    @Override
-    public Color buttonBackgroudColor() {
-        return hex("#0F2854");
-    }
-
-    @Override
-    public Color buttonhoverColor() {
-        return hex("#1C4D8D");
-    }
-
-    @Override
-    public Color buttonTextColor() {
-        return hex("#F7F8F0");
-    }
-
-    @Override
-    public Color buttonPressedColor() {
-        return hex("#0A1C3A");
-    }
-
-    @Override
-    public Color buttonDisabledColor() {
-        return hex("#7A7A7A");
-    }
-
-    @Override
-    public Color buttonBorderColor() {
-        return hex("#0F2854");
-    }
-
+    public static final Font FONT = new Font("SansSerif", Font.PLAIN, 14);
+    public static final Font FONT_BOLD = new Font("SansSerif", Font.BOLD, 14);
+    public static final Font FONT_TITLE = new Font("SansSerif", Font.BOLD, 22);
 }
